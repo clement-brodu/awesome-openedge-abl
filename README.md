@@ -71,6 +71,7 @@ If you think open source is a good idea, don't hesitate to recommend it to Progr
 - [usagi-coffee/abl-language-server](https://github.com/usagi-coffee/abl-language-server) - Rust language server protocol (LSP) implementation for ABL.
 - [Progress tools](http://progress-tools.x10.mx) - Collection of OpenEdge tools: Piew ABL code editor, PL plugin for Total Commander, r-code decompiler **[$]**, Xcode decrypter **[$]**
 - [Iceberg](https://github.com/progress/iceberg) - A collection of code, utilities, and guides from real-world customer engagements.
+- [TableScope](https://github.com/similegian/TableScope) - Web app that shows the reads, creates, updates and deletes on each table of a running OpenEdge database, close to real time.
 
 ## Usefull resources
 
